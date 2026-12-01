@@ -1,0 +1,2 @@
+forecast_id,model_version,day0,item,forecast_chance,direction,no_forecast_reason,key_inputs,why,baseline_guesses,recorded_at,live,fingerprint,corrects_id
+EXAMPLECO-day0-demo-v1,demo-v1,Day 0 of week 1,Example Co. (made up),0.53,up,,"5-day move vs market -3.1%; no announcement","Fell behind the market without news, so the rule leans bounce back","always yes: up; follow today: down","Day 0, 2 hours after close",yes,(hash),
